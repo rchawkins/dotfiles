@@ -110,6 +110,10 @@ alias gaa='git add -A'
 alias gd='git diff'
 alias gds='git diff --staged'
 alias gup='git push'
+alias gupf='git push --force'
+alias gpu='git pull'
+alias gpur='git pull --rebase'
+alias gre='git rebase'
 
 ##############
 # Environment
