@@ -22,7 +22,7 @@ setopt HIST_IGNORE_SPACE         # Don't record an entry starting with a space.
 setopt interactivecomments
 
 # include additional special characters as word bounderies
- WORDCHARS='*?_-[]~='
+ WORDCHARS='*?_-[]~=|'
 
 # use Ctrl-k for kill-word instead of kill-line; I find kill-word super useful but the alt-d binding sucks
 bindkey '^k' kill-word
@@ -106,7 +106,12 @@ alias uvr='uv run'
 
 alias gs='git status --short --branch'
 alias gco='git checkout'
+alias gcom='git checkout main'
+alias gci='git commit'
+alias ga='git add'
 alias gaa='git add -A'
+alias gbr='git branch'
+alias gsw='git switch'
 alias gd='git diff'
 alias gds='git diff --staged'
 alias gup='git push'
@@ -114,6 +119,8 @@ alias gupf='git push --force'
 alias gpu='git pull'
 alias gpur='git pull --rebase'
 alias gre='git rebase'
+alias gl='git l -30'
+alias gll='git l'
 
 ##############
 # Environment
@@ -149,3 +156,4 @@ if [ -d "$CONFIG_DIR" ]; then
     done
 fi
 
+export PATH="$HOME/bin:$PATH"
