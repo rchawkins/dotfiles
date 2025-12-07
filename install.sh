@@ -83,6 +83,7 @@ install_file "${DOTFILES_DIR}/.bashrc" "${HOME}/.bashrc"
 # git
 install_file "${DOTFILES_DIR}/.gitconfig" "${HOME}/.gitconfig"
 install_file "${DOTFILES_DIR}/.gitignore" "${HOME}/.gitignore"
+install_file "${DOTFILES_DIR}/.githelpers" "${HOME}/.githelpers"
 
 # Neovim
 mkdir -p "${HOME}/.config/nvim/lua/core/"
