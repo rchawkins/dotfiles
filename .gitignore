@@ -51,3 +51,7 @@ go.work
 # Brew
 Brewfile.lock.json
 
+# claude
+.claude/
+CLAUDE.local.md
+

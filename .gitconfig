@@ -2,8 +2,10 @@
   path = ~/.gitconfig.local
 
 [core]
-filemode = false
-whitespace=-indent-with-non-tab,trailing-space,cr-at-eol,tab-in-indent
+  filemode = false
+  whitespace=-indent-with-non-tab,trailing-space,cr-at-eol,tab-in-indent
+  editor = nvim
+  excludesFile = /Users/chrisha/.gitignore
 
 [push]
   default = current
@@ -12,18 +14,18 @@ whitespace=-indent-with-non-tab,trailing-space,cr-at-eol,tab-in-indent
   ui = true
 
 [color "diff"]
-whitespace = red reverse
+  whitespace = red reverse
 
 [diff]
-    noprefix = true
-    renames = true
-    renameLimit = 2000
+  noprefix = true
+  renames = true
+  renameLimit = 2000
 
 [pretty]
-    hist      = "%C(yellow)%h %C(green)(%ad)%C(blue)[%an]%C(red)%d %C(reset)% %s"
+  hist = "%C(yellow)%h %C(green)(%ad)%C(blue)[%an]%C(red)%d %C(reset)% %s"
 
 [merge]
-    conflictstyle = diff3
+  conflictstyle = diff3
 
 [alias]
   co        = checkout
@@ -41,22 +43,23 @@ whitespace = red reverse
   h         = !git --no-pager hist -10
   hh        = !git --no-pager hist -30
 
-  l = "!. ~/.githelpers && pretty_git_log"
-  la = "!git l --all"
-  lr = "!git l -30"
-  lra = "!git lr --all"
-  lg = "!git l -G $1 -- $2"
+  l         = "!. ~/.githelpers && pretty_git_log"
+  la        = "!git l --all"
+  lr        = "!git l -30"
+  lra       = "!git lr --all"
+  lg        = "!git l -G $1 -- $2"
 
   longhist  = log --pretty=hist --decorate --stat --date=relative
   lh        = !git longhist -10
 
   filelog   = log -u
 
+[init]
+  defaultBranch = main
+
 [credential]
-	helper = /usr/local/share/gcm-core/git-credential-manager
+  helper = 
+  helper = /usr/local/share/gcm-core/git-credential-manager
 
 [credential "https://dev.azure.com"]
-	useHttpPath = true
-
-[init]
-	defaultBranch = main
+  useHttpPath = true
